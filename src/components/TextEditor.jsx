@@ -2,9 +2,7 @@ import { useEffect, useRef, useImperativeHandle } from 'react';
 import Quill from 'quill';
 import 'quill/dist/quill.snow.css';
 
-
-
-export default function TextEditor({ref, id="", deltaContent = undefined, placeholder="", onTextChange, }){
+export default function TextEditor({ref, deltaContent = undefined, placeholder="", onTextChange, }){
     const quillRef = useRef();
     const toolbarID = "toolbar";
     const editorID = "editor";
